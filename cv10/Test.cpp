@@ -1,0 +1,64 @@
+#include "Ucty.h"
+
+#include <iostream>
+#include <stdexcept>
+#include <vector>
+
+
+
+//Implementujte funkci zkusVybrat v testovacím programu níže. Zavolá ucet.vyber(castka) a při úspěchu vypíše majitele, vybranou částku a nový zůstatek. Zachytává výjimky v tomto pořadí:
+//NedostatekProstredku – vypište požadovanou a dostupnou částku.
+//std::invalid_argument – vypište, že je částka neplatná.
+//std::exception – obecná záloha.
+
+/*
+void zkusVybrat(Ucet& ucet, double castka) {
+    // TODO
+}
+*/
+
+void vypisUcty(const std::vector<Ucet*>& ucty) {
+    for (const Ucet* u : ucty) {
+        std::cout << u->typ() << " " << u->majitel_()
+            << ": zustatek " << u->zustatek_()
+            << ", limit " << u->limit() << "\n";
+    }
+}
+
+
+
+int main() {
+    std::vector<Ucet*> ucty;
+    /*
+    ucty.push_back(new BeznyUcet("Jana", 1000.0, 500.0));
+    ucty.push_back(new SporiciUcet("Petr", 2000.0));
+
+    // neplatny ucet: konstruktor vyhodi vyjimku
+    try {
+        ucty.push_back(new SporiciUcet("Karel", -100.0));
+    } catch (const std::invalid_argument& e) {
+        std::cout << "Ucet nelze vytvorit: " << e.what() << "\n";
+    }
+
+    vypisUcty(ucty);
+
+    std::cout << "\n--- vybery ---\n";
+    zkusVybrat(*ucty[0], 1300.0);
+    zkusVybrat(*ucty[0], 300.0);
+    zkusVybrat(*ucty[1], 2500.0);
+    zkusVybrat(*ucty[1], -10.0);
+    zkusVybrat(*ucty[1], 500.0);
+
+    std::cout << "\n--- vklad a uzaverka ---\n";
+    ucty[0]->vloz(400.0);
+    for (Ucet* u : ucty) {
+        u->mesicniUzaverka();
+    }
+    vypisUcty(ucty);
+
+    for (Ucet* u : ucty) {
+        delete u;
+    }
+    */
+    return 0;
+}
